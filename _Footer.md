@@ -1,0 +1,1 @@
+This page is part of my testing wiki.  This footer appears on all pages.
